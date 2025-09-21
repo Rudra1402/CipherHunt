@@ -1,0 +1,8 @@
+APP_NAME="CipherHunt"
+APP_VERSION="1.0"
+
+AWS_REGION="us-east-2"
+AWS_REGION_NAME="Ohio"
+AWS_REGION_FULL_NAME="US East (Ohio)"
+
+DYNAMODB_USERS_TABLE="db-users"
